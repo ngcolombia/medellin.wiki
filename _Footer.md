@@ -1,0 +1,1 @@
+![banner angular medellin](https://github.com/angular-medellin/meetup/blob/master/assets/angular-medellin-banner.png?raw=true)
