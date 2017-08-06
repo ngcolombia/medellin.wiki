@@ -1,5 +1,3 @@
-![](https://github.com/angular-medellin/meetup/blob/master/assets/angular-medellin-banner.png?raw=true)
-
 # 📊 Angular Medellín Roadmap 📊
 
 In Angular Medellín we are eager to do more practical stuff 🙋, we want our members to get their hands dirty (🖐💩) on projects, apps, OSS, among others! 🔥 
@@ -45,3 +43,5 @@ You want to participate? 😏 Not a ~number(NaN)~ problem! Just **click** the is
 [@MelinaMejia95]: https://github.com/MelinaMejia95
 [@alvaromartinez986]: https://github.com/alvaromartinez986
 [@cardotrejos]: https://github.com/cardotrejos
+
+![Banner Angular Medellín](https://github.com/angular-medellin/meetup/blob/master/assets/angular-medellin-banner.png?raw=true)
