@@ -1,13 +1,13 @@
-In Angular Medellín we are eager to do more practical stuff 🙋, we want our members to get their hands dirty (🖐💩) on projects, apps, OSS, among others! 🔥 
+> In Angular Medellín we are eager to do more practical stuff 🙋, we want our members to get their hands dirty (🖐💩) on projects, apps, OSS, among others! 🔥 
 
-## ⌚️ Short Term ⌚️
+## 1. Short Term ⌚️
 
 | Milestones          | Status          | Complexity | Issue     |
 | --------------------|-----------------|:----------:|-----------|
 | 📋 Meetup Form      | ✅ In progress | Small      | **[#30]** |
 | ♿ Accessible Meetup| ✅ In progress | Medium     | **[#25]** |
 
-## ⌚️ Middle Term ⌚️
+## 2. Middle Term ⌚️⌚️
 
 | Milestones          | Status          | Complexity | Issue     |
 | --------------------|-----------------|:----------:|-----------|
@@ -15,7 +15,7 @@ In Angular Medellín we are eager to do more practical stuff 🙋, we want our m
 | 📬 Newsletter       | 🖐 On Hold     | Medium     | **[#16]** | 
 | 📢 Social Networks  | ⏰ Not started | Medium     | **[#51]** | 
 
-## ⌚️ Long Term ⌚️
+## 3. Long Term ⌚️⌚️⌚️
 
 | Milestones          | Status          | Complexity | Issue     |
 | --------------------|-----------------|:----------:|-----------|
