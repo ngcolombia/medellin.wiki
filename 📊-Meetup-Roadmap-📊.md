@@ -1,0 +1,43 @@
+In Angular Medellín we are eager to do more practical stuff 🙋, we want our members to get their hands dirty (🖐💩) on projects, apps, OSS, among others! 🔥 
+
+## ⌚️ Short Term ⌚️
+
+| Milestones          | Status          | Complexity | Issue     |
+| --------------------|-----------------|:----------:|-----------|
+| 📋 Meetup Form      | ✅ In progress | Small      | **[#30]** |
+| ♿ Accessible Meetup| ✅ In progress | Medium     | **[#25]** |
+
+## ⌚️ Middle Term ⌚️
+
+| Milestones          | Status          | Complexity | Issue     |
+| --------------------|-----------------|:----------:|-----------|
+| 💻 Website          | ⏰ Not started | High       |  **[#57]**|
+| 📬 Newsletter       | 🖐 On Hold     | Medium     | **[#16]** | 
+| 📢 Social Networks  | ⏰ Not started | Medium     | **[#51]** | 
+
+## ⌚️ Long Term ⌚️
+
+| Milestones          | Status          | Complexity | Issue     |
+| --------------------|-----------------|:----------:|-----------|
+| 📝 Blog             | ⏰ Not started | High       | **[#34]** |
+| 📡 Meetup Streaming | ⏰ Not started | Mid        | **[#54]** |
+| 📺 Video Promo      | ⏰ Not started | Mid        | **[#47]** |
+
+You want to participate? 😏 Not a ~number(NaN)~ problem! Just **click** the issue number, **read** the thread and **put** a comment saying you want to be part of it! 💪
+
+[#30]: https://github.com/angular-medellin/meetup/issues/30
+[#25]: https://github.com/angular-medellin/meetup/issues/25
+[#16]: https://github.com/angular-medellin/meetup/issues/16
+[#34]: https://github.com/angular-medellin/meetup/issues/34
+[#47]: https://github.com/angular-medellin/meetup/issues/47
+[#51]: https://github.com/angular-medellin/meetup/issues/51
+[#54]: https://github.com/angular-medellin/meetup/issues/54
+[#57]: https://github.com/angular-medellin/meetup/issues/57
+[@Shinkei]: https://github.com/Shinkei
+[@alejandronanez]: https://github.com/alejandronanez
+[@danielcb29]: https://github.com/danielcb29
+[@jdjuan]: https://github.com/jdjuan
+[@teffcode]: https://github.com/teffcode
+[@MelinaMejia95]: https://github.com/MelinaMejia95
+[@alvaromartinez986]: https://github.com/alvaromartinez986
+[@cardotrejos]: https://github.com/cardotrejos
