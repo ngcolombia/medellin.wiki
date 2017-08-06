@@ -4,26 +4,26 @@
 
 ## 1. Short Term ⌚️
 
-| Milestones          | Status          | Complexity | Issue     |
-| --------------------|-----------------|:----------:|-----------|
-| 📋 Meetup Form      | ✅ In progress | Small      | **[#30]** |
-| ♿ Accessible Meetup| ✅ In progress | Medium     | **[#25]** |
+| Milestones          | Status          | Complexity | Issue     | Leader                 |
+| --------------------|-----------------|:----------:|:---------:|:----------------------:|
+| 📋 Meetup Form      | ✅ In progress | Small      | **[#30]** | 🕺 **[@danielcb29]** 🕺 
+| ♿ Accessible Meetup| ✅ In progress | Medium     | **[#25]** | 🕺 **[@jdjuan]** 🕺     
 
 ## 2. Middle Term ⌚️⌚️
 
-| Milestones          | Status          | Complexity | Issue     |
-| --------------------|-----------------|:----------:|-----------|
-| 💻 Website          | ⏰ Not started | High       |  **[#57]**|
-| 📬 Newsletter       | 🖐 On Hold     | Medium     | **[#16]** | 
-| 📢 Social Networks  | ⏰ Not started | Medium     | **[#51]** | 
+| Milestones          | Status          | Complexity | Issue     | Leader        |
+| --------------------|-----------------|:----------:|-----------|:-------------:|
+| 💻 Website          | ⏰ Not started | High       |  **[#57]**| 😏 It could be you 😏
+| 📬 Newsletter       | 🖐 On Hold     | Medium     | **[#16]** | 😏 It could be you 😏
+| 📢 Social Networks  | ⏰ Not started | Medium     | **[#51]** | 😏 It could be you 😏
 
 ## 3. Long Term ⌚️⌚️⌚️
 
-| Milestones          | Status          | Complexity | Issue     |
-| --------------------|-----------------|:----------:|-----------|
-| 📝 Blog             | ⏰ Not started | High       | **[#34]** |
-| 📡 Meetup Streaming | ⏰ Not started | Mid        | **[#54]** |
-| 📺 Video Promo      | ⏰ Not started | Mid        | **[#47]** |
+| Milestones          | Status          | Complexity | Issue     | Leader        |
+| --------------------|-----------------|:----------:|-----------|:-------------:|
+| 📝 Blog             | ⏰ Not started | High       | **[#34]** |😏 It could be you 😏
+| 📡 Meetup Streaming | ⏰ Not started | Mid        | **[#54]** |😏 It could be you 😏
+| 📺 Video Promo      | ⏰ Not started | Mid        | **[#47]** |😏 It could be you 😏
 
 You want to participate? 😏 Not a ~number(NaN)~ problem! Just **click** the issue number, **read** the thread and **put** a comment saying you want to be part of it! 💪
 
