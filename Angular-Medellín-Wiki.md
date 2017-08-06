@@ -1,4 +1,4 @@
-# 📊 Angular Medellí Roadmap 📊
+# 📊 Angular Medellín Roadmap 📊
 
 > In Angular Medellín we are eager to do more practical stuff 🙋, we want our members to get their hands dirty (🖐💩) on projects, apps, OSS, among others! 🔥 
 
