@@ -7,7 +7,8 @@ In Angular Medellín we are eager to do more practical stuff 🙋, we want our m
 | Milestones          | Status          | Complexity | Issue     | Leader                 |
 | --------------------|-----------------|:----------:|:---------:|:----------------------:|
 | 📋 Meetup Form      | ✅ In progress | Small      | **[#30]** | 🕺 **[@danielcb29]** 🕺 
-| ♿ Accessible Meetup| ✅ In progress | Medium     | **[#25]** | 🕺 **[@jdjuan]** 🕺     
+| ♿ Accessible Meetup| ✅ In progress | Medium     | **[#25]** | 🕺 **[@jdjuan]** 🕺
+| 💪 Meetup Challenges| ⏰ Not started | Easy       | **[Repo]** | 😏 It could be you 😏
 
 ## 2. Middle Term ⌚️⌚️
 
@@ -35,6 +36,7 @@ You want to participate? 😏 Not a ~number(NaN)~ problem! Just **click** the is
 [#51]: https://github.com/angular-medellin/meetup/issues/51
 [#54]: https://github.com/angular-medellin/meetup/issues/54
 [#57]: https://github.com/angular-medellin/meetup/issues/57
+[Repo]: https://github.com/angular-medellin/challenges
 [@Shinkei]: https://github.com/Shinkei
 [@alejandronanez]: https://github.com/alejandronanez
 [@danielcb29]: https://github.com/danielcb29
