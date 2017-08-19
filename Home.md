@@ -8,13 +8,13 @@ In Angular Medellín we are eager to do more practical stuff 🙋, we want our m
 | --------------------|-----------------|:----------:|:---------:|:----------------------:|
 | 📋 Meetup Form      | ✅ In progress | Small      | **[#30]** | 🕺 **[@danielcb29]** 🕺 
 | ♿ Accessible Meetup| ✅ In progress | Medium     | **[#25]** | 🕺 **[@jdjuan]** 🕺
-| 💪 Meetup Challenges| ⏰ Not started | Easy       | **[Repo]** | 😏 It could be you 😏
+| 💪 Meetup Challenges| ⏰ Not started | Easy       | **[Repo]** | 💃 **[@ltciro]** 💃
 
 ## 2. Middle Term ⌚️⌚️
 
 | Milestones          | Status          | Complexity | Issue     | Leader        |
 | --------------------|-----------------|:----------:|-----------|:-------------:|
-| 💻 Website          | ⏰ Not started | High       |  **[#57]**| 🕺 **[@Fabian-Buitrago]** 🕺 
+| 💻 Website          | ⏰ Not started | High       |  **[#57]**| 🕺 **[@Fabian-Buitrago]** 🕺
 | 📬 Newsletter       | 🖐 On Hold     | Medium     | **[#16]** | 😏 It could be you 😏
 | 📢 Social Networks  | ⏰ Not started | Medium     | **[#51]** | 😏 It could be you 😏
 
@@ -22,7 +22,7 @@ In Angular Medellín we are eager to do more practical stuff 🙋, we want our m
 
 | Milestones          | Status          | Complexity | Issue     | Leader        |
 | --------------------|-----------------|:----------:|-----------|:-------------:|
-| 📝 Blog             | ⏰ Not started | High       | **[#34]** |😏 It could be you 😏
+| 📝 Blog             | ⏰ Not started | High       | **[#34]** |🕺 **[@pablovem]** 🕺
 | 📡 Meetup Streaming | ⏰ Not started | Mid        | **[#54]** |😏 It could be you 😏
 | 📺 Video Promo      | ⏰ Not started | Mid        | **[#47]** |😏 It could be you 😏
 
@@ -38,6 +38,8 @@ You want to participate? 😏 Not a ~number(NaN)~ problem! Just **click** the is
 [#57]: https://github.com/angular-medellin/meetup/issues/57
 [Repo]: https://github.com/angular-medellin/challenges
 [@Shinkei]: https://github.com/Shinkei
+[@ltciro]: https://github.com/ltciro
+[@pablovem]: https://github.com/pablovem
 [@alejandronanez]: https://github.com/alejandronanez
 [@danielcb29]: https://github.com/danielcb29
 [@jdjuan]: https://github.com/jdjuan
