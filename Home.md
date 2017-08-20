@@ -6,15 +6,15 @@ In Angular Medellín we are eager to do more practical stuff 🙋, we want our m
 
 | Milestones          | Status          | Complexity | Issue     | Leader                 |
 | --------------------|-----------------|:----------:|:---------:|:----------------------:|
-| 📋 Meetup Form      | ✅ In progress | Small      | **[#30]** | 🕺 **[@danielcb29]** 🕺 
-| ♿ Accessible Meetup| ✅ In progress | Medium     | **[#25]** | 🕺 **[@jdjuan]** 🕺
-| 💪 Meetup Challenges| ⏰ Not started | Easy       | **[Repo]** | 💃 **[@ltciro]** 💃
+| 📋 Meetup Form      | ✅ In progress | Small      | **[#30]** | [<img src="https://avatars0.githubusercontent.com/u/8260962?v=3" width="100px;"/><br /><sub>**Daniel Correa**</sub>](https://github.com/danielcb29)<br />
+| ♿ Accessible Meetup| ✅ In progress | Medium     | **[#25]** | [<img src="https://avatars3.githubusercontent.com/u/3171900?v=3" width="100px;"/><br /><sub>**Juan Herrera**</sub>](http://juandavidherrera.com/en)<br />
+| 💪 Meetup Challenges| ✅ In progress | Easy       | **[Repo]** | [<img src="https://avatars0.githubusercontent.com/u/17012545?v=3" width="100px;"/><br /><sub>**Laura Ciro**</sub>](https://github.com/ltciro)<br /> 
 
 ## 2. Middle Term ⌚️⌚️
 
 | Milestones          | Status          | Complexity | Issue     | Leader        |
 | --------------------|-----------------|:----------:|-----------|:-------------:|
-| 💻 Website          | ⏰ Not started | High       |  **[#57]**| 🕺 **[@Fabian-Buitrago]** 🕺
+| 💻 Website          | ✅ In progress | High       |  **[#57]**| [<img src="https://avatars1.githubusercontent.com/u/9866446?v=3" width="100px;"/><br /><sub>**Fabian Buitrago**</sub>](https://github.com/Fabian-Buitrago)<br /> 
 | 📬 Newsletter       | 🖐 On Hold     | Medium     | **[#16]** | 😏 It could be you 😏
 | 📢 Social Networks  | ⏰ Not started | Medium     | **[#51]** | 😏 It could be you 😏
 
@@ -22,7 +22,7 @@ In Angular Medellín we are eager to do more practical stuff 🙋, we want our m
 
 | Milestones          | Status          | Complexity | Issue     | Leader        |
 | --------------------|-----------------|:----------:|-----------|:-------------:|
-| 📝 Blog             | ⏰ Not started | High       | **[#34]** |🕺 **[@pablovem]** 🕺
+| 📝 Blog             | ✅ In progress | High       | **[#34]** |[<img src="https://avatars1.githubusercontent.com/u/1382824?v=4" width="100px;"/><br /><sub>**Pablo Velásquez**</sub>](http://www.pablovem.com/)<br /> 
 | 📡 Meetup Streaming | ⏰ Not started | Mid        | **[#54]** |😏 It could be you 😏
 | 📺 Video Promo      | ⏰ Not started | Mid        | **[#47]** |😏 It could be you 😏
 
@@ -37,14 +37,3 @@ You want to participate? 😏 Not a ~number(NaN)~ problem! Just **click** the is
 [#54]: https://github.com/angular-medellin/meetup/issues/54
 [#57]: https://github.com/angular-medellin/meetup/issues/57
 [Repo]: https://github.com/angular-medellin/challenges
-[@Shinkei]: https://github.com/Shinkei
-[@ltciro]: https://github.com/ltciro
-[@pablovem]: https://github.com/pablovem
-[@alejandronanez]: https://github.com/alejandronanez
-[@danielcb29]: https://github.com/danielcb29
-[@jdjuan]: https://github.com/jdjuan
-[@teffcode]: https://github.com/teffcode
-[@MelinaMejia95]: https://github.com/MelinaMejia95
-[@Fabian-Buitrago]: https://github.com/Fabian-Buitrago
-[@alvaromartinez986]: https://github.com/alvaromartinez986
-[@cardotrejos]: https://github.com/cardotrejos
