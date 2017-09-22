@@ -1,5 +1,3 @@
-# Blog Guidelines
-
 First of all, thanks for taking the time to contribute 🎉👍 and for being interested in writing an article for our [blog](https://medium.com/angularmedellin)📄 .
 
 ## Why is this in english?
